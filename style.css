@@ -371,3 +371,23 @@ img{-webkit-user-drag:none}
 .lap-forecast{margin-top:12px;padding:12px;border-radius:12px;background:color-mix(in srgb,var(--brand) 10%,transparent)}
 .lap-forecast b{color:var(--brand)}.lap-order .lap-action{margin:12px 0 0;padding-bottom:0}.lap-order b,.lap-action b{font-size:15px}
 .lap-now details{padding:6px 0 12px}.lap-now summary{cursor:pointer;color:var(--mute)}
+
+/* 0.34: выбор даты на главной и календарь реальных отметок. */
+.mark-nav,.mark-switch,.mark-month,.mark-past,.mark-legend,.mark-legend>span,.mark-cell>span{display:flex;align-items:center;gap:8px}
+.mark-nav{margin:4px 0 11px}.mark-switch,.mark-cal-open{border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.mark-switch{flex:1;min-width:0;gap:0}.mark-arrow,.mark-cal-open{display:grid;place-items:center;padding:0;flex:none;color:var(--brand)}
+.mark-arrow{width:44px;min-height:46px;font-size:28px;line-height:1}.mark-arrow:disabled,.mark-cell:disabled{opacity:.25;cursor:default}
+.mark-cal-open{width:52px;height:52px;color:var(--brand)}.mark-cal-open svg{width:24px;height:24px}
+.mark-date{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:50px;min-width:0;flex:1;text-align:center;line-height:1.25;margin:0;padding:4px 0}
+.mark-date strong{font-size:15px}.mark-date small{display:block;color:var(--mute);font-size:12px}.mark-date:focus-within{outline:2px solid var(--brand);border-radius:8px}
+.mark-date input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;padding:0;cursor:pointer}
+.mark-date input::-webkit-calendar-picker-indicator{position:absolute;inset:0;margin:0;padding:0;width:100%;height:100%;cursor:pointer}
+.mark-month,.mark-past{justify-content:space-between}.mark-past{margin:5px 0}.mark-month b,.mark-past b{text-transform:capitalize}
+.mark-grid-card.rc{padding:7px 7px 0}.mark-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.mark-grid small{font-weight:600;padding:6px 0;font-size:12px;color:var(--mute);text-transform:uppercase}
+.mark-cell{color:var(--ink);font-size:15px;position:relative;min-width:0;min-height:44px;line-height:1;border:1px solid transparent;border-radius:12px;padding:6px 0 0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px;font-variant-numeric:tabular-nums}
+.mark-cell>span{min-height:6px;gap:3px}.mark-cell[aria-current=date]{font-weight:800;color:var(--brand);border-color:var(--line)}
+.mark-cell[aria-pressed=true]{outline:2px solid var(--brand);outline-offset:-2px;background:color-mix(in srgb,var(--brand) 12%,transparent);font-weight:800}
+.mark-dot{flex:none;width:6px;height:6px;border-radius:50%;display:inline-block;background:#22b989}
+.mark-dot.med{background:#a78bfa}.mark-legend{border-top:1px solid var(--line);padding:6px 6px;margin-top:6px;flex-wrap:wrap;gap:12px;font-size:12px}
+.mark-legend>span{gap:5px}.mark-legend button{margin-left:auto;min-height:36px}.mark-jump{margin-top:10px}
