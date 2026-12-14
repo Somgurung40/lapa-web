@@ -391,3 +391,7 @@ img{-webkit-user-drag:none}
 .mark-dot{flex:none;width:6px;height:6px;border-radius:50%;display:inline-block;background:#22b989}
 .mark-dot.med{background:#a78bfa}.mark-legend{border-top:1px solid var(--line);padding:6px 6px;margin-top:6px;flex-wrap:wrap;gap:12px;font-size:12px}
 .mark-legend>span{gap:5px}.mark-legend button{margin-left:auto;min-height:36px}.mark-jump{margin-top:10px}
+
+.mark-status,.marked-fact{margin:9px 0;padding:11px 13px;background:color-mix(in srgb,#fbbf24 10%,var(--card));border:1px solid color-mix(in srgb,#fbbf24 35%,var(--line));border-radius:14px;font-size:13px;line-height:1.45;color:var(--ink)}
+.marked-fact{background:color-mix(in srgb,var(--brand) 10%,var(--card));border-color:var(--line)}
+.check .mark-edit{flex:none;max-width:34%;white-space:normal;overflow-wrap:anywhere;font-size:13px}.check.done input[data-give]~div{opacity:1;text-decoration:none}.check.done input[data-give]~div .m{opacity:1;color:var(--brand);line-height:1.4;margin-top:3px}
